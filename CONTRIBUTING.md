@@ -35,6 +35,10 @@ Local development and CI use the same test dependencies from
 Async fixtures use function-scoped event loops, configured explicitly in
 `pytest.ini`.
 
+The build workflow publishes images under the current repository's owner.
+Only the upstream repository updates its GitOps deployment repository; forks
+do not modify upstream deployments.
+
 All changes should include tests. Run the full suite before submitting:
 
 ```bash

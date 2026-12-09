@@ -64,6 +64,7 @@ jobs:
           labels: ${{ steps.meta.outputs.labels }}
 
       - name: Update GitOps repo
+        if: github.repository == 'John6810/myaudi-api'
         env:
           GH_TOKEN: ${{ secrets.GITOPS_PAT }}
         run: |
