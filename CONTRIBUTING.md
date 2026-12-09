@@ -7,7 +7,7 @@ Thanks for your interest in myaudi-api!
 ```bash
 git clone https://github.com/John6810/myaudi-api.git
 cd myaudi-api
-pip install -r requirements.txt
+python -m pip install -r requirements-dev.txt
 python -m pytest tests/ -v
 ```
 
@@ -27,6 +27,13 @@ python -m pytest tests/ -v
 - No unnecessary dependencies
 
 ## Tests
+
+Local development and CI use the same test dependencies from
+`requirements-dev.txt`. Keep the `aiohttp` cap in `requirements.txt` until
+`aioresponses` supports newer releases; production installs still use only
+`requirements.txt`.
+Async fixtures use function-scoped event loops, configured explicitly in
+`pytest.ini`.
 
 All changes should include tests. Run the full suite before submitting:
 

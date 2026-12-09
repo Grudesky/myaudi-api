@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=9.2,<10
+pytest-asyncio>=1.5,<2
+aioresponses==0.7.9
+httpx>=0.28,<1
